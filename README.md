@@ -3,51 +3,62 @@
 
   # تطبيق باقي | Baqi App 🌿
   
-  **لا تدع منتجاتك تنتهي صلاحيتها دون أن تدري!**
-  تطبيق ذكي يساعدك على تتبع تواريخ انتهاء الصلاحية لمنتجاتك (طعام، أدوية، مستحضرات تجميل) وتنبيهك قبل انتهائها لتقليل الهدر المالي والغذائي.
-
-  [![جرب التطبيق الآن](https://img.shields.io/badge/-جرب_التطبيق_الآن-2ecc71?style=for-the-badge&logo=app-store&logoColor=white)](https://baqi-frontend.pages.dev)
+  **🔗 رابط التطبيق | App Link:**  
+  [https://baqi-frontend.pages.dev/](https://baqi-frontend.pages.dev/)
 </div>
 
 <br/>
 
-## 📱 صور من داخل التطبيق
+---
+
+### 🇸🇦 نبذة عن التطبيق (عربي)
+
+تطبيق **باقي** فكرته بسيطة: كم مرة ترمي أكل، أدوية، أو حتى منتجات تجميل لأن صلاحيتها انتهت وأنت ناسيها؟ التطبيق هذا يحل المشكلة.
+تدخل التطبيق، تصور تاريخ الانتهاء المكتوب على العلبة، والتطبيق يتعرف عليه من الصورة ويحفظه لك. وقبل ما ينتهي المنتج، بيجيك إشعار يذكرك تستخدمه.
+
+**ليش سويته؟**
+- عشان نقلل الهدر (الفلوس والنعمة اللي تروح بالزبالة).
+- التطبيق ما يطلب منك تسجل دخول أبداً، وما يرفع صورك لأي سيرفر (قراءة التواريخ تصير جوا جهازك بس)، فخصوصيتك مضمونة 100%.
+- يمديك تضيفه في شاشة جوالك الرئيسية كأنه تطبيق عادي (PWA).
+
+**التقنيات المستخدمة بشكل عام:**
+الواجهة مبنية بـ React، والباك-إند على Cloudflare Workers مع قواعد بيانات D1. والتعرف على التواريخ يتم محلياً باستخدام تقنية (OCR).
+
+---
+
+### 🇺🇸 About the App (English)
+
+**Baqi** is a simple app that helps you track expiration dates for your food, cosmetics, and medicine so you don't end up throwing them away. 
+
+You just open the app, scan the printed expiry date with your camera, and it saves it for you. Before the product expires, you get a push notification reminding you to use it.
+
+**Why I built it:**
+- To stop wasting money and resources.
+- The app requires zero login. It doesn't upload your photos anywhere (the camera processing happens entirely on your local device). Your privacy is 100% guaranteed.
+- It works as a Progressive Web App (PWA) so you can install it right to your home screen.
+
+**Tech Stack:**
+Built with React, Cloudflare Workers, D1 Database, and local on-device OCR AI.
+
+---
+
+### 📱 Screenshots | صور من التطبيق
 
 <div align="center">
   <table>
     <tr>
       <td align="center">
-        <b>الصفحة الرئيسية وإدارة المنتجات</b><br/>
+        <b>الرئيسية | Home</b><br/>
         <img src="./main page.png" width="250" />
       </td>
       <td align="center">
-        <b>إضافة منتج عبر مسح التاريخ بالكاميرا الذكية</b><br/>
+        <b>المسح بالكاميرا | Camera Scan</b><br/>
         <img src="./add prodcut camera.jpeg" width="250" />
       </td>
       <td align="center">
-        <b>الإدخال اليدوي السريع والمريح</b><br/>
+        <b>إضافة يدوية | Manual Add</b><br/>
         <img src="./add product manully.png" width="250" />
       </td>
     </tr>
   </table>
-</div>
-
-## ✨ مميزات التطبيق
-
-- **🤖 المسح الذكي (OCR):** لا داعي للكتابة! استخدم كاميرا هاتفك لمسح تاريخ الانتهاء المطبوع على المنتج وسيقوم التطبيق بقراءته تلقائياً.
-- **🔔 تنبيهات استباقية:** سيرسل لك التطبيق إشعارات لتنبيهك قبل انتهاء صلاحية أي منتج بأيام، لكي تستخدمه بدلاً من رميه.
-- **🛡️ خصوصية تامة:** التطبيق لا يطلب منك إنشاء حساب، ولا يطلب كلمات مرور، ومعالجة الصور تتم داخل هاتفك بالكامل لضمان سرية معلوماتك.
-- **📱 تطبيق ويب تقدمي (PWA):** يمكنك تثبيت التطبيق على الشاشة الرئيسية لهاتفك (آيفون وأندرويد) واستخدامه كأي تطبيق أصلي.
-
-## 🛠️ التقنيات المستخدمة (لمحة عامة)
-تم بناء التطبيق باستخدام أحدث تقنيات الويب لضمان السرعة والموثوقية العالية:
-- واجهة مستخدم تفاعلية وسريعة الاستجابة.
-- تقنية الذكاء الاصطناعي (OCR) للتعرف الضوئي على الحروف.
-- قاعدة بيانات سحابية لحظية وموزعة عالمياً (Edge Computing).
-- نظام إشعارات فوري ومجدول.
-
----
-
-<div align="center">
-  <b>تم التصميم والتطوير بكل شغف للحفاظ على مواردنا وتقليل الهدر 🌍</b>
 </div>
