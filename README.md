@@ -5,6 +5,9 @@
   
   **🔗 رابط التطبيق | App Link:**  
   [https://baqi-frontend.pages.dev/](https://baqi-frontend.pages.dev/)
+
+  <br/>
+  <img src="./QR CODE Baqi app.png" alt="QR Code" width="120" />
 </div>
 
 <br/>
